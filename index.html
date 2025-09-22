@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saniya Chavan | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* ===== Global ===== */
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    body{background:#f5f5f5;color:#333;line-height:1.6;}
+    a{text-decoration:none;color:inherit;}
+    section{padding:80px 10%;}
+
+    /* ===== Navbar ===== */
+    nav{position:fixed;width:100%;top:0;left:0;background:#111;z-index:1000;display:flex;justify-content:space-between;align-items:center;padding:20px 10%;}
+    nav h1{color:#fff;font-size:1.5rem;}
+    nav ul{list-style:none;display:flex;}
+    nav ul li{margin-left:30px;}
+    nav ul li a{color:#fff;font-weight:500;transition:0.3s;}
+    nav ul li a:hover{color:#6a11cb;}
+
+    /* ===== Hero ===== */
+    #hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(to right,#6a11cb,#2575fc);color:#fff;text-align:center;}
+    #hero h1{font-size:3rem;margin-bottom:20px;}
+    #hero p{font-size:1.2rem;margin-bottom:30px;}
+    #hero a{background:#fff;color:#2575fc;padding:12px 25px;border-radius:30px;font-weight:600;transition:0.3s;}
+    #hero a:hover{background:#2575fc;color:#fff;}
+
+    /* ===== About ===== */
+    #about h2, #skills h2, #projects h2, #education h2, #contact h2{text-align:center;color:#2575fc;margin-bottom:20px;font-size:2rem;}
+    #about p{text-align:center;max-width:700px;margin:auto;font-size:1.1rem;}
+
+    /* ===== Skills ===== */
+    .skills-list{text-align:center;margin-top:20px;}
+    .skills-list span{display:inline-block;background:#6a11cb;color:#fff;padding:10px 20px;margin:10px;border-radius:20px;transition:0.3s;}
+    .skills-list span:hover{transform:scale(1.1);}
+
+    /* ===== Projects ===== */
+    .projects-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:30px;}
+    .project-card{background:#fff;padding:20px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.1);transition:0.3s;}
+    .project-card:hover{transform:translateY(-5px);}
+    .project-card h3{color:#6a11cb;margin-bottom:10px;}
+
+    /* ===== Education ===== */
+    #education p{text-align:center;font-weight:600;font-size:1.1rem;}
+
+    /* ===== Contact ===== */
+    .contact-links{text-align:center;margin-top:20px;}
+    .contact-links a{display:inline-block;margin:10px;background:#6a11cb;color:#fff;padding:12px 25px;border-radius:25px;transition:0.3s;}
+    .contact-links a:hover{background:#2575fc;}
+
+    /* ===== Footer ===== */
+    footer{text-align:center;padding:20px;background:#111;color:#fff;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>Saniya</h1>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <h1>Hello, I'm <span>Saniya Chavan</span></h1>
+    <p>Computer Science Student | AI & ML Enthusiast | Web Developer</p>
+    <a href="#contact">Contact Me</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm a Computer Science student with an interest in AI, Machine Learning, and Web Development. 
+    I enjoy learning new technologies and building impactful projects that solve real-world problems.</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <span>Python</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>Java</span>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <h3>School Management System</h3>
+        <p>A Java-based project to help teachers manage student records and streamline school activities.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <p>Gharda Institute of Technology, Lavel<br>Computer Science Engineering (T.E.)<br>2023 - 2027</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-links">
+      <a href="mailto:en23246933@git-india.edu.in"><i class="fa fa-envelope"></i> Email</a>
+      <a href="https://www.linkedin.com/in/saniya-chavan-0150b52b0" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Saniya Sambhaji Chavan. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
